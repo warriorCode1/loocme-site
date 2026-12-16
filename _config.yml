@@ -1,0 +1,5 @@
+title: LoocMe
+description: Privacy policy and support for the LoocMe iPhone app
+theme: jekyll-theme-minimal
+exclude:
+  - README.md
